@@ -1,0 +1,64 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f6fb;
+}
+
+.container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+h1 {
+  color: #1f3d7a;
+}
+
+.description {
+  margin-bottom: 1.5rem;
+  color: #3a4458;
+}
+
+.panel {
+  background: white;
+  border-radius: 10px;
+  border: 1px solid #d7deef;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #bcc7e2;
+  border-radius: 6px;
+  margin-bottom: 0.8rem;
+}
+
+button {
+  border: 0;
+  background: #2952cc;
+  color: #fff;
+  padding: 0.65rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d45bc;
+}
+
+ul {
+  margin-top: 0.8rem;
+  padding-left: 1.2rem;
+}

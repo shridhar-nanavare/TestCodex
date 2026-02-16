@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vue Pub/Sub Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+  </head>
+  <body>
+    <main id="app" class="container">
+      <h1>Vue Pub/Sub Communication Demo</h1>
+      <p class="description">
+        This example mirrors the publisher/subscriber widget communication concept from the
+        Dassault Systèmes documentation using a lightweight in-app event bus.
+      </p>
+
+      <section class="panel">
+        <h2>Publisher Widget</h2>
+        <label for="message">Message to publish</label>
+        <input id="message" v-model="message" placeholder="Type a message" />
+        <button @click="publish">Publish</button>
+      </section>
+
+      <section class="panel">
+        <h2>Subscriber Widget</h2>
+        <p>
+          <strong>Latest event:</strong>
+          <span>{{ latestMessage || 'No message received yet.' }}</span>
+        </p>
+        <ul>
+          <li v-for="(entry, idx) in history" :key="idx">{{ entry }}</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
